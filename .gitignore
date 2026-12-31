@@ -9,7 +9,9 @@ dist/
 
 # Private Data
 RunnerUp/
+2026/
 gym
+cykel
 *.ods
 *.gpx
 *.tcx
@@ -17,6 +19,7 @@ GEMINI.md
 
 # Generated Data (root level only)
 /wrapped_data.json
+/wrapped_data_2026.json
 
 # Logs
 *.log

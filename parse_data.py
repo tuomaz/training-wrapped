@@ -405,7 +405,7 @@ def generate_wrapped_json():
             "total_km_cycle": total_km_cycle,
             "total_gym": len(gym),
             "total_cardio": len(all_activities),
-            "total_hours": sum([a.get('duration_sec', 0) for a in all_activities]) / 3600 # Approx from all GPS + ODS (ODS has no duration, treated as 0 here?)
+            "total_hours": sum([a.get('duration_sec', 0) for a in all_activities]) / 3600 + len(gym) # Cardio GPS + 1h per gym session
         },
         "highlights": {
             "longest_run": max([a['distance_km'] for a in gps_running], default=0),

@@ -1,0 +1,3258 @@
+{
+  "year": 2026,
+  "summary": {
+    "total_sessions": 286,
+    "total_km": 1864.0626050239944,
+    "total_km_run": 1005.0304395522618,
+    "total_km_cycle": 859.0321654717325,
+    "total_gym": 72,
+    "total_cardio": 214,
+    "total_hours": 214.75972222222222
+  },
+  "highlights": {
+    "longest_run": 15.729242766495247,
+    "longest_ride": 58.6,
+    "top_exercises": [
+      "Militärpress",
+      "Benböj",
+      "Skivstångsrodd"
+    ],
+    "longest_streak": 15,
+    "best_run_week": {
+      "week": 31,
+      "distance": 40.12215173773706
+    },
+    "best_cycle_week": {
+      "week": 26,
+      "distance": 78.0
+    },
+    "best_gym_month": {
+      "month": 11,
+      "count": 9
+    },
+    "top_5_longest_runs": [
+      {
+        "date": "2026-04-11",
+        "type": "Running",
+        "distance_km": 15.729242766495247,
+        "duration_sec": 6230.0,
+        "source": "gpx"
+      },
+      {
+        "date": "2026-10-03",
+        "type": "Running",
+        "distance_km": 15.683603526395817,
+        "duration_sec": 6246.0,
+        "source": "gpx"
+      },
+      {
+        "date": "2026-12-28",
+        "type": "Running",
+        "distance_km": 15.034033735246942,
+        "duration_sec": 6074.0,
+        "source": "gpx"
+      },
+      {
+        "date": "2026-07-12",
+        "type": "Running",
+        "distance_km": 15.032539031404477,
+        "duration_sec": 5747.0,
+        "source": "gpx"
+      },
+      {
+        "date": "2026-07-29",
+        "type": "Running",
+        "distance_km": 15.020696982393376,
+        "duration_sec": 5998.0,
+        "source": "gpx"
+      }
+    ],
+    "top_5_fastest_runs": [
+      {
+        "date": "2026-04-27",
+        "type": "Running",
+        "distance_km": 3.261857983525057,
+        "duration_sec": 963.0,
+        "source": "gpx",
+        "speed_kmh": 12.193861620654419,
+        "pace": "4:55"
+      },
+      {
+        "date": "2026-05-25",
+        "type": "Running",
+        "distance_km": 3.2758130226698783,
+        "duration_sec": 973.0,
+        "source": "gpx",
+        "speed_kmh": 12.12017151244765,
+        "pace": "4:57"
+      },
+      {
+        "date": "2026-05-11",
+        "type": "Running",
+        "distance_km": 3.246357357374522,
+        "duration_sec": 983.0,
+        "source": "gpx",
+        "speed_kmh": 11.888999477668646,
+        "pace": "5:02"
+      },
+      {
+        "date": "2026-04-23",
+        "type": "Running",
+        "distance_km": 3.2697861927928003,
+        "duration_sec": 999.0,
+        "source": "gpx",
+        "speed_kmh": 11.783013307361442,
+        "pace": "5:05"
+      },
+      {
+        "date": "2026-06-08",
+        "type": "Running",
+        "distance_km": 5.1467553521064,
+        "duration_sec": 1586.0,
+        "source": "gpx",
+        "speed_kmh": 11.682420723570644,
+        "pace": "5:08"
+      }
+    ],
+    "top_5_longest_rides": [
+      {
+        "date": "2026-06-27",
+        "type": "Cycling",
+        "distance_km": 58.6,
+        "duration_sec": 7874,
+        "duration_str": "2:11:14",
+        "speed_kmh": 26.79197358394717,
+        "route": "BV25 - Sävar - Täfteböle - Nydala - Ica Maxi - Yttertavle - BV25",
+        "source": "cykel"
+      },
+      {
+        "date": "2026-07-11",
+        "type": "Cycling",
+        "distance_km": 51.8,
+        "duration_sec": 6971,
+        "duration_str": "1:56:11",
+        "speed_kmh": 26.7508248457897,
+        "route": "BV25 - Sävar - Täfteböle - Nydala - Ica Maxi - Yttertavle - BV25",
+        "source": "merged"
+      },
+      {
+        "date": "2026-09-06",
+        "type": "Cycling",
+        "distance_km": 50.3,
+        "duration_sec": 7660,
+        "duration_str": "2:07:40",
+        "speed_kmh": 23.63968668407311,
+        "route": "Järvsö-runda",
+        "source": "merged"
+      },
+      {
+        "date": "2026-09-26",
+        "type": "Cycling",
+        "distance_km": 40.6,
+        "duration_sec": 6901,
+        "duration_str": "1:55:01",
+        "speed_kmh": 21.179539197217796,
+        "route": "Torre - Pilar - Rebate - San Miguel - Campomar",
+        "source": "cykel"
+      },
+      {
+        "date": "2026-09-28",
+        "type": "Cycling",
+        "distance_km": 40.6,
+        "duration_sec": 6481,
+        "duration_str": "1:48:01",
+        "speed_kmh": 22.552075297022064,
+        "route": "Torre - Pilar - Rebate - San Miguel - Campomar",
+        "source": "merged"
+      }
+    ],
+    "top_5_fastest_rides": [
+      {
+        "date": "2026-06-13",
+        "type": "Cycling",
+        "distance_km": 19.4,
+        "duration_sec": 2373,
+        "duration_str": "0:39:33",
+        "speed_kmh": 29.431099873577747,
+        "route": "BV25 - Sävar - Täfteböle - BV25",
+        "source": "merged"
+      },
+      {
+        "date": "2026-05-16",
+        "type": "Cycling",
+        "distance_km": 19.5,
+        "duration_sec": 2413,
+        "duration_str": "0:40:13",
+        "speed_kmh": 29.092416079569002,
+        "route": "BV25 - Sävar - Täfteböle - BV25",
+        "source": "merged"
+      },
+      {
+        "date": "2026-08-15",
+        "type": "Cycling",
+        "distance_km": 19.5,
+        "duration_sec": 2423,
+        "duration_str": "0:40:23",
+        "speed_kmh": 28.972348328518365,
+        "route": "BV25 - Sävar - Täfteböle - BV25",
+        "source": "merged"
+      },
+      {
+        "date": "2026-09-12",
+        "type": "Cycling",
+        "distance_km": 19.4,
+        "duration_sec": 2414,
+        "duration_str": "0:40:14",
+        "speed_kmh": 28.93123446561723,
+        "route": "BV25 - Sävar - Täfteböle - BV25",
+        "source": "merged"
+      },
+      {
+        "date": "2026-05-29",
+        "type": "Cycling",
+        "distance_km": 19.6,
+        "duration_sec": 2459,
+        "duration_str": "0:40:59",
+        "speed_kmh": 28.694591297275316,
+        "route": "BV25 - Sävar - Täfteböle - BV25",
+        "source": "merged"
+      }
+    ]
+  },
+  "charts": {
+    "monthly": [
+      {
+        "month": 1,
+        "run": 14,
+        "cycle": 0,
+        "gym": 8,
+        "walk": 0,
+        "total": 22
+      },
+      {
+        "month": 2,
+        "run": 14,
+        "cycle": 0,
+        "gym": 4,
+        "walk": 0,
+        "total": 18
+      },
+      {
+        "month": 3,
+        "run": 15,
+        "cycle": 0,
+        "gym": 8,
+        "walk": 0,
+        "total": 23
+      },
+      {
+        "month": 4,
+        "run": 12,
+        "cycle": 7,
+        "gym": 8,
+        "walk": 0,
+        "total": 27
+      },
+      {
+        "month": 5,
+        "run": 16,
+        "cycle": 7,
+        "gym": 8,
+        "walk": 0,
+        "total": 31
+      },
+      {
+        "month": 6,
+        "run": 16,
+        "cycle": 7,
+        "gym": 5,
+        "walk": 0,
+        "total": 28
+      },
+      {
+        "month": 7,
+        "run": 16,
+        "cycle": 6,
+        "gym": 5,
+        "walk": 0,
+        "total": 27
+      },
+      {
+        "month": 8,
+        "run": 15,
+        "cycle": 6,
+        "gym": 4,
+        "walk": 0,
+        "total": 25
+      },
+      {
+        "month": 9,
+        "run": 15,
+        "cycle": 6,
+        "gym": 3,
+        "walk": 0,
+        "total": 24
+      },
+      {
+        "month": 10,
+        "run": 16,
+        "cycle": 0,
+        "gym": 4,
+        "walk": 0,
+        "total": 20
+      },
+      {
+        "month": 11,
+        "run": 13,
+        "cycle": 0,
+        "gym": 9,
+        "walk": 0,
+        "total": 22
+      },
+      {
+        "month": 12,
+        "run": 13,
+        "cycle": 0,
+        "gym": 6,
+        "walk": 0,
+        "total": 19
+      }
+    ],
+    "day_of_week": [
+      {
+        "day": "Mon",
+        "count": 43
+      },
+      {
+        "day": "Tue",
+        "count": 43
+      },
+      {
+        "day": "Wed",
+        "count": 40
+      },
+      {
+        "day": "Thu",
+        "count": 32
+      },
+      {
+        "day": "Fri",
+        "count": 42
+      },
+      {
+        "day": "Sat",
+        "count": 55
+      },
+      {
+        "day": "Sun",
+        "count": 31
+      }
+    ]
+  },
+  "gym_log": [
+    {
+      "date": "2026-01-06",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-01-10",
+      "exercises": [
+        "Bänkpress 40, 60, 70, 75, 75, 80, 70, 60, 50 x 5",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 100 kg",
+        "Skivstångsrodd 5x5 60 kg"
+      ]
+    },
+    {
+      "date": "2026-01-14",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-01-16",
+      "exercises": [
+        "Bänkpress 5x5 70 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-01-20",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-01-24",
+      "exercises": [
+        "Bänkpress 5x5 70 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-01-28",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-01-30",
+      "exercises": [
+        "Bänkpress 5x5 70 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-02-07",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-02-13",
+      "exercises": [
+        "Bänkpress 5x5 70 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-02-20",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "exercises": [
+        "Bänkpress 5x5 70 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-11",
+      "exercises": [
+        "Hantelpress 3x12 30kg",
+        "Flys 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "exercises": [
+        "Bänkpress 5x5 70 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-15",
+      "exercises": [
+        "Hantelpress 3x12 30kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "exercises": [
+        "Bänkpress 5x5 75 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-19",
+      "exercises": [
+        "Bänkpress 5x5 75 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-21",
+      "exercises": [
+        "Bänkpress 5x5 75 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-23",
+      "exercises": [
+        "Hantelpress 5x5 30 kg",
+        "Flys med 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "exercises": [
+        "Bänkpress 5x5 75 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-04",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-06",
+      "exercises": [
+        "Bänkpress 5x5 75 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-10",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 42,5 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "exercises": [
+        "Bänkpress 5x5 75 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-17",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 42,5 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-20",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-24",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 42,5 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-04-28",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 42,5 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg"
+      ]
+    },
+    {
+      "date": "2026-05-02",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 5x5 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-12",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-14",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 105 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-20",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 107,5 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-22",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-26",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-05-30",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "exercises": [
+        "Bänkpress 5x5 82,5 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-06-05",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-06-09",
+      "exercises": [
+        "Bänkpress 5x5 82,5 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-06-13",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-07-03",
+      "exercises": [
+        "Hantelpress 5x5 32,5 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 90 kg",
+        "Marklyft 2x5 60 kg",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5 15 kg",
+        "Triceps 5x5 drag 6"
+      ]
+    },
+    {
+      "date": "2026-07-05",
+      "exercises": [
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 100 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x5 60 kg",
+        "Hantelpress 5x5 32,5 kg",
+        "Skepp: Oosterdam."
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 110 kg",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 60",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 65 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-08-01",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 65 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x1"
+      ]
+    },
+    {
+      "date": "2026-08-17",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 50 kg ännu djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 40 kg ännu djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 60 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s",
+        "2026-10-02",
+        "Slow start efter skada revben, kopiera inte!",
+        "Hantelpress 3x9 30 kg",
+        "Flys 3x10 3 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7 går ej",
+        "Dips 3x15 går ej",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s",
+        "2026-10-06",
+        "Slow start efter skada revben, kopiera inte!",
+        "Hantelpress 3x12 30 kg",
+        "Militärpress 5x5 30 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x5",
+        "Dips 3x15 går ej",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s",
+        "2026-10-10",
+        "Slow start efter skada revben, kopiera inte!",
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 5 kg",
+        "Militärpress 5x5 30 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x5",
+        "Dips 3x15 går ej",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "exercises": [
+        "Slow start efter skada revben, kopiera inte!",
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 8 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x5",
+        "Dips 3x15 går ej",
+        "Bicepscurl stång hantel 3x5+5 32,5 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "exercises": [
+        "Slow start efter skada revben, kopiera inte!",
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x5",
+        "Dips 3x15 går ej",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "exercises": [
+        "Slow start efter skada revben, kopiera inte!",
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 9 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 10 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x5",
+        "Dips 3x15 går ej",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 10 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x5",
+        "Dips 3x5",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Dips 3x15",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "exercises": [
+        "Hantelpress 3x12 30kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "exercises": [
+        "Hantelpress 3x12 30 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 40 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "exercises": [
+        "Bänkpress 5x5 82,5 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 42,5 kg",
+        "Benböj 5x5 70 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "exercises": [
+        "Bänkpress 5x5 80 kg",
+        "Flys 3x10 12 kg",
+        "Militärpress 5x5 42,5 kg",
+        "Benböj 5x5 80 kg djupare än tidigare",
+        "Skivstångsrodd 5x5 60 kg",
+        "Marklyft 3x12 60 kg",
+        "Ryggresning på bänk 3x15 15 kg",
+        "Mage på bänk 3x15",
+        "Chins 3x7",
+        "Bicepscurl stång hantel 3x5+5 35 16 kg",
+        "Triceps 5x5 drag 75",
+        "Balansplatta 60 s"
+      ]
+    }
+  ],
+  "cardio_log": [
+    {
+      "date": "2026-01-01",
+      "type": "Running",
+      "distance_km": 5.591304694230641,
+      "duration_sec": 2061.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-03",
+      "type": "Running",
+      "distance_km": 5.138268617950392,
+      "duration_sec": 2157.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-05",
+      "type": "Running",
+      "distance_km": 3.302470718635579,
+      "duration_sec": 1239.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-07",
+      "type": "Running",
+      "distance_km": 5.635875374141168,
+      "duration_sec": 2124.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-09",
+      "type": "Running",
+      "distance_km": 5.508952847656681,
+      "duration_sec": 1976.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-11",
+      "type": "Running",
+      "distance_km": 5.5987592454751685,
+      "duration_sec": 1941.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-15",
+      "type": "Running",
+      "distance_km": 3.3548826213858307,
+      "duration_sec": 1378.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-17",
+      "type": "Running",
+      "distance_km": 5.632530456640114,
+      "duration_sec": 2130.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-19",
+      "type": "Running",
+      "distance_km": 3.3224460243388507,
+      "duration_sec": 1198.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-21",
+      "type": "Running",
+      "distance_km": 5.67640916037858,
+      "duration_sec": 2229.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-23",
+      "type": "Running",
+      "distance_km": 5.580392613045507,
+      "duration_sec": 2017.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-27",
+      "type": "Running",
+      "distance_km": 1.7313127916813476,
+      "duration_sec": 631.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-29",
+      "type": "Running",
+      "distance_km": 5.583726297307169,
+      "duration_sec": 2121.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-01-31",
+      "type": "Running",
+      "distance_km": 3.445554618084022,
+      "duration_sec": 1203.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-02",
+      "type": "Running",
+      "distance_km": 4.9850795778369275,
+      "duration_sec": 1864.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-04",
+      "type": "Running",
+      "distance_km": 7.645294221419367,
+      "duration_sec": 2816.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-06",
+      "type": "Running",
+      "distance_km": 5.622372241561424,
+      "duration_sec": 2173.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-08",
+      "type": "Running",
+      "distance_km": 6.36918829757431,
+      "duration_sec": 2287.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-10",
+      "type": "Running",
+      "distance_km": 1.606786182720096,
+      "duration_sec": 607.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-12",
+      "type": "Running",
+      "distance_km": 3.353265211359674,
+      "duration_sec": 1231.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-14",
+      "type": "Running",
+      "distance_km": 1.9669594467130198,
+      "duration_sec": 756.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-16",
+      "type": "Running",
+      "distance_km": 1.5592734887763184,
+      "duration_sec": 614.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-18",
+      "type": "Running",
+      "distance_km": 1.7299688663854305,
+      "duration_sec": 903.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-20",
+      "type": "Running",
+      "distance_km": 3.3346825288137745,
+      "duration_sec": 1288.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-22",
+      "type": "Running",
+      "distance_km": 3.9580807824582487,
+      "duration_sec": 1692.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-24",
+      "type": "Running",
+      "distance_km": 1.6392334421354582,
+      "duration_sec": 666.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-26",
+      "type": "Running",
+      "distance_km": 5.614644842850335,
+      "duration_sec": 2148.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-02-28",
+      "type": "Running",
+      "distance_km": 3.82365674568949,
+      "duration_sec": 1387.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-02",
+      "type": "Running",
+      "distance_km": 2.1673330051452955,
+      "duration_sec": 1003.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-04",
+      "type": "Running",
+      "distance_km": 2.234133950769911,
+      "duration_sec": 918.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-06",
+      "type": "Running",
+      "distance_km": 2.5905100863649544,
+      "duration_sec": 1011.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-08",
+      "type": "Running",
+      "distance_km": 3.589186382244575,
+      "duration_sec": 1365.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-10",
+      "type": "Running",
+      "distance_km": 5.594644269585036,
+      "duration_sec": 2142.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-12",
+      "type": "Running",
+      "distance_km": 5.12793600775047,
+      "duration_sec": 1919.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-14",
+      "type": "Running",
+      "distance_km": 6.365684355432877,
+      "duration_sec": 2238.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-16",
+      "type": "Running",
+      "distance_km": 6.346839086919174,
+      "duration_sec": 2213.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-18",
+      "type": "Running",
+      "distance_km": 5.620494658870618,
+      "duration_sec": 2100.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-20",
+      "type": "Running",
+      "distance_km": 6.366675892877074,
+      "duration_sec": 2274.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-22",
+      "type": "Running",
+      "distance_km": 6.139894768265514,
+      "duration_sec": 2096.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-24",
+      "type": "Running",
+      "distance_km": 1.627453216189098,
+      "duration_sec": 645.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-26",
+      "type": "Running",
+      "distance_km": 2.058249500177361,
+      "duration_sec": 800.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-28",
+      "type": "Running",
+      "distance_km": 5.597001668345363,
+      "duration_sec": 2248.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-03-30",
+      "type": "Running",
+      "distance_km": 1.9614568290955539,
+      "duration_sec": 612.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-01",
+      "type": "Running",
+      "distance_km": 5.595326502237352,
+      "duration_sec": 2185.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-03",
+      "type": "Running",
+      "distance_km": 7.842993662748628,
+      "duration_sec": 2939.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-05",
+      "type": "Running",
+      "distance_km": 8.579734041357428,
+      "duration_sec": 3538.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-07",
+      "type": "Running",
+      "distance_km": 5.5636954353608745,
+      "duration_sec": 1901.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-09",
+      "type": "Running",
+      "distance_km": 5.562290585357518,
+      "duration_sec": 1860.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-11",
+      "type": "Running",
+      "distance_km": 15.729242766495247,
+      "duration_sec": 6230.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-17",
+      "type": "Running",
+      "distance_km": 5.57077414097011,
+      "duration_sec": 2095.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-21",
+      "type": "Running",
+      "distance_km": 12.763192121897962,
+      "duration_sec": 4786.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-23",
+      "type": "Running",
+      "distance_km": 3.2697861927928003,
+      "duration_sec": 999.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-25",
+      "type": "Running",
+      "distance_km": 5.566062901597181,
+      "duration_sec": 2155.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "Running",
+      "distance_km": 3.261857983525057,
+      "duration_sec": 963.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-29",
+      "type": "Running",
+      "distance_km": 1.955118507647761,
+      "duration_sec": 658.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-01",
+      "type": "Running",
+      "distance_km": 9.55434652251863,
+      "duration_sec": 3590.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-03",
+      "type": "Running",
+      "distance_km": 11.735819955827328,
+      "duration_sec": 4442.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-05",
+      "type": "Running",
+      "distance_km": 10.1381179124215,
+      "duration_sec": 3551.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-07",
+      "type": "Running",
+      "distance_km": 6.673506184049321,
+      "duration_sec": 2412.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-09",
+      "type": "Running",
+      "distance_km": 3.2722721283906737,
+      "duration_sec": 1171.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-11",
+      "type": "Running",
+      "distance_km": 3.246357357374522,
+      "duration_sec": 983.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-13",
+      "type": "Running",
+      "distance_km": 5.548058360842838,
+      "duration_sec": 1996.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-15",
+      "type": "Running",
+      "distance_km": 9.464407238113166,
+      "duration_sec": 3683.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-17",
+      "type": "Running",
+      "distance_km": 14.988459690280745,
+      "duration_sec": 5539.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-19",
+      "type": "Running",
+      "distance_km": 1.9907016514329858,
+      "duration_sec": 925.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-21",
+      "type": "Running",
+      "distance_km": 9.518497904288035,
+      "duration_sec": 3513.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-23",
+      "type": "Running",
+      "distance_km": 14.988487143035101,
+      "duration_sec": 5313.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-25",
+      "type": "Running",
+      "distance_km": 3.2758130226698783,
+      "duration_sec": 973.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-27",
+      "type": "Running",
+      "distance_km": 7.410711375551923,
+      "duration_sec": 2825.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-29",
+      "type": "Running",
+      "distance_km": 7.401685967648099,
+      "duration_sec": 2593.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-05-31",
+      "type": "Running",
+      "distance_km": 15.018551893547261,
+      "duration_sec": 5728.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-02",
+      "type": "Running",
+      "distance_km": 5.162654830483738,
+      "duration_sec": 1624.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-04",
+      "type": "Running",
+      "distance_km": 9.524351267104969,
+      "duration_sec": 3437.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "Running",
+      "distance_km": 14.982760196918502,
+      "duration_sec": 5655.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-08",
+      "type": "Running",
+      "distance_km": 5.1467553521064,
+      "duration_sec": 1586.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-10",
+      "type": "Running",
+      "distance_km": 7.487549040815938,
+      "duration_sec": 2843.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-12",
+      "type": "Running",
+      "distance_km": 5.5778817337613225,
+      "duration_sec": 2173.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-14",
+      "type": "Running",
+      "distance_km": 10.085862955715921,
+      "duration_sec": 4207.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-16",
+      "type": "Running",
+      "distance_km": 1.9484343224036094,
+      "duration_sec": 776.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-18",
+      "type": "Running",
+      "distance_km": 1.9981171926577617,
+      "duration_sec": 961.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-20",
+      "type": "Running",
+      "distance_km": 1.9360433125978893,
+      "duration_sec": 920.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-22",
+      "type": "Running",
+      "distance_km": 5.169208193025259,
+      "duration_sec": 1634.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-24",
+      "type": "Running",
+      "distance_km": 6.109501872215121,
+      "duration_sec": 2198.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-24",
+      "type": "Running",
+      "distance_km": 1.6609957834995999,
+      "duration_sec": 622.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-26",
+      "type": "Running",
+      "distance_km": 9.565855355904032,
+      "duration_sec": 3466.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-28",
+      "type": "Running",
+      "distance_km": 15.001947361584024,
+      "duration_sec": 5272.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-06-30",
+      "type": "Running",
+      "distance_km": 1.8642360765538983,
+      "duration_sec": 789.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-02",
+      "type": "Running",
+      "distance_km": 4.02502311767626,
+      "duration_sec": 1556.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-04",
+      "type": "Running",
+      "distance_km": 5.130958665698415,
+      "duration_sec": 1925.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-06",
+      "type": "Running",
+      "distance_km": 5.431239988929106,
+      "duration_sec": 1987.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-08",
+      "type": "Running",
+      "distance_km": 2.3650583686435107,
+      "duration_sec": 846.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-10",
+      "type": "Running",
+      "distance_km": 7.39568280884748,
+      "duration_sec": 2778.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-12",
+      "type": "Running",
+      "distance_km": 15.032539031404477,
+      "duration_sec": 5747.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-14",
+      "type": "Running",
+      "distance_km": 4.204126528358796,
+      "duration_sec": 2089.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-16",
+      "type": "Running",
+      "distance_km": 4.989200164963122,
+      "duration_sec": 1784.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-18",
+      "type": "Running",
+      "distance_km": 14.967613213582103,
+      "duration_sec": 5518.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-20",
+      "type": "Running",
+      "distance_km": 3.2612295164684277,
+      "duration_sec": 1027.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-22",
+      "type": "Running",
+      "distance_km": 1.8675484720537219,
+      "duration_sec": 755.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-23",
+      "type": "Running",
+      "distance_km": 1.9524459223044133,
+      "duration_sec": 858.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-25",
+      "type": "Running",
+      "distance_km": 5.585676969213454,
+      "duration_sec": 2114.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "Running",
+      "distance_km": 4.54637075604942,
+      "duration_sec": 1691.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-29",
+      "type": "Running",
+      "distance_km": 15.020696982393376,
+      "duration_sec": 5998.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-07-31",
+      "type": "Running",
+      "distance_km": 5.56117355390846,
+      "duration_sec": 2105.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-02",
+      "type": "Running",
+      "distance_km": 14.993910445385806,
+      "duration_sec": 5844.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-04",
+      "type": "Running",
+      "distance_km": 6.10159929205512,
+      "duration_sec": 2357.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-06",
+      "type": "Running",
+      "distance_km": 6.703673182792283,
+      "duration_sec": 2269.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-08",
+      "type": "Running",
+      "distance_km": 6.601291399800073,
+      "duration_sec": 2279.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-10",
+      "type": "Running",
+      "distance_km": 5.398169801854407,
+      "duration_sec": 1893.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-12",
+      "type": "Running",
+      "distance_km": 2.361014469672024,
+      "duration_sec": 943.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Running",
+      "distance_km": 5.546771413849223,
+      "duration_sec": 2120.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-16",
+      "type": "Running",
+      "distance_km": 14.629436522275695,
+      "duration_sec": 5974.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-18",
+      "type": "Running",
+      "distance_km": 3.268983491185344,
+      "duration_sec": 1025.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-20",
+      "type": "Running",
+      "distance_km": 5.697377776778307,
+      "duration_sec": 2149.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-22",
+      "type": "Running",
+      "distance_km": 5.550132689165792,
+      "duration_sec": 2106.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-24",
+      "type": "Running",
+      "distance_km": 12.228759851046657,
+      "duration_sec": 4431.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-26",
+      "type": "Running",
+      "distance_km": 1.8093166296848273,
+      "duration_sec": 813.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-28",
+      "type": "Running",
+      "distance_km": 1.5956240376136812,
+      "duration_sec": 678.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-08-30",
+      "type": "Running",
+      "distance_km": 2.251430332499207,
+      "duration_sec": 1650.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-01",
+      "type": "Running",
+      "distance_km": 3.3039427645080925,
+      "duration_sec": 1315.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "Running",
+      "distance_km": 3.2827909261343193,
+      "duration_sec": 1219.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "Running",
+      "distance_km": 11.485952572605738,
+      "duration_sec": 5035.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "Running",
+      "distance_km": 5.54218608393922,
+      "duration_sec": 2169.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-09",
+      "type": "Running",
+      "distance_km": 5.552905131119082,
+      "duration_sec": 2214.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-11",
+      "type": "Running",
+      "distance_km": 9.092090311070946,
+      "duration_sec": 3722.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-13",
+      "type": "Running",
+      "distance_km": 5.552998764803462,
+      "duration_sec": 1955.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-15",
+      "type": "Running",
+      "distance_km": 3.276171568393459,
+      "duration_sec": 1091.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "Running",
+      "distance_km": 5.713780505915089,
+      "duration_sec": 2159.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-19",
+      "type": "Running",
+      "distance_km": 9.570340999795159,
+      "duration_sec": 3423.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-21",
+      "type": "Running",
+      "distance_km": 1.9993898586460623,
+      "duration_sec": 789.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "Running",
+      "distance_km": 1.0643161771674363,
+      "duration_sec": 2372.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "Running",
+      "distance_km": 1.112506993156178,
+      "duration_sec": 1306.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-27",
+      "type": "Running",
+      "distance_km": 5.377582153357806,
+      "duration_sec": 2271.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-09-29",
+      "type": "Running",
+      "distance_km": 6.171305283477123,
+      "duration_sec": 2400.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "Running",
+      "distance_km": 5.713313823940198,
+      "duration_sec": 2209.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-03",
+      "type": "Running",
+      "distance_km": 15.683603526395817,
+      "duration_sec": 6246.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "Running",
+      "distance_km": 5.51278697382263,
+      "duration_sec": 1856.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-07",
+      "type": "Running",
+      "distance_km": 6.3095650869340965,
+      "duration_sec": 2270.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-09",
+      "type": "Running",
+      "distance_km": 7.979163442017458,
+      "duration_sec": 3131.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-11",
+      "type": "Running",
+      "distance_km": 7.7000572804163365,
+      "duration_sec": 3013.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-13",
+      "type": "Running",
+      "distance_km": 3.33474394175473,
+      "duration_sec": 1042.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "Running",
+      "distance_km": 5.784480186406706,
+      "duration_sec": 2176.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-17",
+      "type": "Running",
+      "distance_km": 5.58533500257496,
+      "duration_sec": 2333.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-19",
+      "type": "Running",
+      "distance_km": 3.3054919680494907,
+      "duration_sec": 1055.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "Running",
+      "distance_km": 2.098146155860783,
+      "duration_sec": 811.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-23",
+      "type": "Running",
+      "distance_km": 7.445673218878901,
+      "duration_sec": 2752.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-25",
+      "type": "Running",
+      "distance_km": 7.796187249594861,
+      "duration_sec": 2832.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "Running",
+      "distance_km": 1.9254951759031858,
+      "duration_sec": 644.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "Running",
+      "distance_km": 5.713714119443045,
+      "duration_sec": 2146.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-10-31",
+      "type": "Running",
+      "distance_km": 5.604625065800747,
+      "duration_sec": 2044.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "Running",
+      "distance_km": 3.2961845815900586,
+      "duration_sec": 1112.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "Running",
+      "distance_km": 5.547950851884887,
+      "duration_sec": 1994.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "Running",
+      "distance_km": 8.118065942119701,
+      "duration_sec": 2854.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-08",
+      "type": "Running",
+      "distance_km": 14.987700574706428,
+      "duration_sec": 6045.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "Running",
+      "distance_km": 3.277504454737084,
+      "duration_sec": 1107.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "Running",
+      "distance_km": 5.0,
+      "duration_sec": 1620.0,
+      "source": "tcx",
+      "note": "Inomhus på TGF"
+    },
+    {
+      "date": "2026-11-14",
+      "type": "Running",
+      "distance_km": 5.671774942099739,
+      "duration_sec": 2088.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "Running",
+      "distance_km": 3.425259122773927,
+      "duration_sec": 1319.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "Running",
+      "distance_km": 3.7270280515304277,
+      "duration_sec": 2341.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-22",
+      "type": "Running",
+      "distance_km": 7.717344623875779,
+      "duration_sec": 3042.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "Running",
+      "distance_km": 5.804360195162233,
+      "duration_sec": 2061.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-28",
+      "type": "Running",
+      "distance_km": 6.384509626269222,
+      "duration_sec": 2465.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Running",
+      "distance_km": 1.9534531005195659,
+      "duration_sec": 752.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "Running",
+      "distance_km": 3.354886687163348,
+      "duration_sec": 1286.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "Running",
+      "distance_km": 5.753165139911251,
+      "duration_sec": 2166.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Running",
+      "distance_km": 1.991684021993313,
+      "duration_sec": 802.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Running",
+      "distance_km": 2.035760614803155,
+      "duration_sec": 812.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "Running",
+      "distance_km": 3.34455350214441,
+      "duration_sec": 1319.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Running",
+      "distance_km": 1.5991426381974823,
+      "duration_sec": 637.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Running",
+      "distance_km": 3.3418303585680773,
+      "duration_sec": 1253.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "Running",
+      "distance_km": 5.791288281635167,
+      "duration_sec": 2273.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "Running",
+      "distance_km": 2.0295058816480367,
+      "duration_sec": 840.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Running",
+      "distance_km": 5.602389483537529,
+      "duration_sec": 2169.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "Running",
+      "distance_km": 2.557020862717485,
+      "duration_sec": 867.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Running",
+      "distance_km": 5.612434936784709,
+      "duration_sec": 2131.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Running",
+      "distance_km": 15.034033735246942,
+      "duration_sec": 6074.0,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-12",
+      "type": "Cycling",
+      "distance_km": 19.4,
+      "duration_sec": 2756,
+      "duration_str": "0:45:56",
+      "speed_kmh": 25.3410740203193,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "Cycling",
+      "distance_km": 5.211126198405643,
+      "duration_sec": 1983.0,
+      "speed_kmh": 9.460440904821137,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-15",
+      "type": "Cycling",
+      "distance_km": 3.2591148380146686,
+      "duration_sec": 1031.0,
+      "speed_kmh": 11.380032412078377,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-18",
+      "type": "Cycling",
+      "distance_km": 19.5,
+      "duration_sec": 2649,
+      "duration_str": "0:44:09",
+      "speed_kmh": 26.500566251415627,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-04-19",
+      "type": "Cycling",
+      "distance_km": 14.561924435312205,
+      "duration_sec": 5325.0,
+      "speed_kmh": 9.844681308380082,
+      "source": "gpx"
+    },
+    {
+      "date": "2026-04-20",
+      "type": "Cycling",
+      "distance_km": 11.8,
+      "duration_sec": 1723,
+      "duration_str": "0:28:43",
+      "speed_kmh": 24.65467208357516,
+      "route": "Till jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-04-20",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1497,
+      "duration_str": "0:24:57",
+      "speed_kmh": 28.617234468937877,
+      "route": "Från jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-01",
+      "type": "Cycling",
+      "distance_km": 25.0,
+      "duration_sec": 3540,
+      "duration_str": "0:59:00",
+      "speed_kmh": 25.423728813559322,
+      "route": "BV25 - Sävar kyrka - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-02",
+      "type": "Cycling",
+      "distance_km": 35.7,
+      "duration_sec": 4924,
+      "duration_str": "1:22:04",
+      "speed_kmh": 26.100731112916332,
+      "route": "BV25 - Tomtebo - Nydala - Sävar - BV25 (grusväg till KB)",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-16",
+      "type": "Cycling",
+      "distance_km": 19.5,
+      "duration_sec": 2413,
+      "duration_str": "0:40:13",
+      "speed_kmh": 29.092416079569002,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-18",
+      "type": "Cycling",
+      "distance_km": 11.8,
+      "duration_sec": 1658,
+      "duration_str": "0:27:38",
+      "speed_kmh": 25.621230398069965,
+      "route": "Til jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-18",
+      "type": "Cycling",
+      "distance_km": 25.9,
+      "duration_sec": 3368,
+      "duration_str": "0:56:08",
+      "speed_kmh": 27.684085510688835,
+      "route": "Från jobb - Nydala - Sävar - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-29",
+      "type": "Cycling",
+      "distance_km": 19.6,
+      "duration_sec": 2459,
+      "duration_str": "0:40:59",
+      "speed_kmh": 28.694591297275316,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-05-30",
+      "type": "Cycling",
+      "distance_km": 25.0,
+      "duration_sec": 3191,
+      "duration_str": "0:53:11",
+      "speed_kmh": 28.20432466311501,
+      "route": "BV25 - Sävar kyrka - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-03",
+      "type": "Cycling",
+      "distance_km": 12.4,
+      "duration_sec": 1583,
+      "duration_str": "0:26:23",
+      "speed_kmh": 28.199620972836385,
+      "route": "Till jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-03",
+      "type": "Cycling",
+      "distance_km": 12.5,
+      "duration_sec": 1570,
+      "duration_str": "0:26:10",
+      "speed_kmh": 28.662420382165607,
+      "route": "Från jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1629,
+      "duration_str": "0:27:09",
+      "speed_kmh": 26.298342541436465,
+      "route": "Till jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1676,
+      "duration_str": "0:27:56",
+      "speed_kmh": 25.560859188544153,
+      "route": "Från jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-13",
+      "type": "Cycling",
+      "distance_km": 19.4,
+      "duration_sec": 2373,
+      "duration_str": "0:39:33",
+      "speed_kmh": 29.431099873577747,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-25",
+      "type": "Cycling",
+      "distance_km": 19.4,
+      "duration_sec": 2470,
+      "duration_str": "0:41:10",
+      "speed_kmh": 28.275303643724698,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-06-27",
+      "type": "Cycling",
+      "distance_km": 58.6,
+      "duration_sec": 7874,
+      "duration_str": "2:11:14",
+      "speed_kmh": 26.79197358394717,
+      "route": "BV25 - Sävar - Täfteböle - Nydala - Ica Maxi - Yttertavle - BV25",
+      "source": "cykel"
+    },
+    {
+      "date": "2026-07-11",
+      "type": "Cycling",
+      "distance_km": 51.8,
+      "duration_sec": 6971,
+      "duration_str": "1:56:11",
+      "speed_kmh": 26.7508248457897,
+      "route": "BV25 - Sävar - Täfteböle - Nydala - Ica Maxi - Yttertavle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "Cycling",
+      "distance_km": 11.8,
+      "duration_sec": 1674,
+      "duration_str": "0:27:54",
+      "speed_kmh": 25.376344086021508,
+      "route": "Till jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "Cycling",
+      "distance_km": 11.8,
+      "duration_sec": 1589,
+      "duration_str": "0:26:29",
+      "speed_kmh": 26.733794839521714,
+      "route": "Från jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-07-19",
+      "type": "Cycling",
+      "distance_km": 35.7,
+      "duration_sec": 4757,
+      "duration_str": "1:19:17",
+      "speed_kmh": 27.017027538364516,
+      "route": "BV25 - Sävar - Nydala - Tomtebo - BV25 (grusväg från KB)",
+      "source": "merged"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "Cycling",
+      "distance_km": 23.7,
+      "duration_sec": 3168,
+      "duration_str": "0:52:48",
+      "speed_kmh": 26.93181818181818,
+      "route": "Natt & CO - Sävar - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-07-30",
+      "type": "Cycling",
+      "distance_km": 35.7,
+      "duration_sec": 4820,
+      "duration_str": "1:20:20",
+      "speed_kmh": 26.66390041493776,
+      "route": "BV25 - Sävar - Nydala - Tomtebo - BV25 (grusväg från KB)",
+      "source": "merged"
+    },
+    {
+      "date": "2026-08-15",
+      "type": "Cycling",
+      "distance_km": 19.5,
+      "duration_sec": 2423,
+      "duration_str": "0:40:23",
+      "speed_kmh": 28.972348328518365,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-08-19",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1669,
+      "duration_str": "0:27:49",
+      "speed_kmh": 25.66806470940683,
+      "route": "Till jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-08-19",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1577,
+      "duration_str": "0:26:17",
+      "speed_kmh": 27.16550412175016,
+      "route": "Från jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-08-23",
+      "type": "Cycling",
+      "distance_km": 35.3,
+      "duration_sec": 4761,
+      "duration_str": "1:19:21",
+      "speed_kmh": 26.691871455576557,
+      "route": "BV25 - Sävar - Nydala - Tomtebo - BV25 (grusväg från KB)",
+      "source": "merged"
+    },
+    {
+      "date": "2026-08-25",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1646,
+      "duration_str": "0:27:26",
+      "speed_kmh": 26.026731470230864,
+      "route": "Till jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-08-25",
+      "type": "Cycling",
+      "distance_km": 11.9,
+      "duration_sec": 1591,
+      "duration_str": "0:26:31",
+      "speed_kmh": 26.926461345066,
+      "route": "Från jobb",
+      "source": "merged"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "Cycling",
+      "distance_km": 21.6,
+      "duration_sec": 10571,
+      "duration_str": "2:56:11",
+      "speed_kmh": 7.355973890833413,
+      "route": "MTB XC Järvsö",
+      "source": "merged"
+    },
+    {
+      "date": "2026-09-06",
+      "type": "Cycling",
+      "distance_km": 50.3,
+      "duration_sec": 7660,
+      "duration_str": "2:07:40",
+      "speed_kmh": 23.63968668407311,
+      "route": "Järvsö-runda",
+      "source": "merged"
+    },
+    {
+      "date": "2026-09-12",
+      "type": "Cycling",
+      "distance_km": 19.4,
+      "duration_sec": 2414,
+      "duration_str": "0:40:14",
+      "speed_kmh": 28.93123446561723,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-09-18",
+      "type": "Cycling",
+      "distance_km": 19.4,
+      "duration_sec": 2702.0,
+      "duration_str": "",
+      "speed_kmh": 25.847520355292374,
+      "route": "BV25 - Sävar - Täfteböle - BV25",
+      "source": "merged"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "Cycling",
+      "distance_km": 40.6,
+      "duration_sec": 6901,
+      "duration_str": "1:55:01",
+      "speed_kmh": 21.179539197217796,
+      "route": "Torre - Pilar - Rebate - San Miguel - Campomar",
+      "source": "cykel"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "Cycling",
+      "distance_km": 40.6,
+      "duration_sec": 6481,
+      "duration_str": "1:48:01",
+      "speed_kmh": 22.552075297022064,
+      "route": "Torre - Pilar - Rebate - San Miguel - Campomar",
+      "source": "merged"
+    }
+  ]
+}
