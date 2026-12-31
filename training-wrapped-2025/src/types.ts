@@ -27,6 +27,12 @@ export interface WrappedData {
     monthly: { month: number; run: number; cycle: number; gym: number; total: number }[];
     day_of_week: { day: string; count: number }[];
   };
+  cardio_log: {
+    date: string;
+    type: string;
+    distance_km: number;
+    duration_sec?: number;
+  }[];
 }
 
 export const MONTH_NAMES = [

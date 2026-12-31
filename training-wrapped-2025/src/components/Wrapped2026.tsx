@@ -72,7 +72,7 @@ function DeltaBadge({
 
 export function Wrapped2026({ data, prevData }: Props) {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const totalSlides = 11;
+  const totalSlides = 12;
 
   const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % totalSlides);
   const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + totalSlides) % totalSlides);
@@ -96,6 +96,20 @@ export function Wrapped2026({ data, prevData }: Props) {
     .sort((a, b) => a.month - b.month);
 
   const powerDay = [...data.charts.day_of_week].sort((a, b) => b.count - a.count)[0]?.day;
+
+  const countMilestones = (d: WrappedData) => {
+    const runs = d.cardio_log.filter((a) => a.type === 'Running');
+    const rides = d.cardio_log.filter((a) => a.type === 'Cycling');
+    return {
+      runs10k: runs.filter((a) => a.distance_km >= 10).length,
+      runs15k: runs.filter((a) => a.distance_km > 15).length,
+      rides30k: rides.filter((a) => a.distance_km > 30).length,
+      rides40k: rides.filter((a) => a.distance_km >= 40).length,
+      rides50k: rides.filter((a) => a.distance_km >= 50).length,
+    };
+  };
+  const ms = countMilestones(data);
+  const prevMs = countMilestones(prevData);
 
   const comparisonRows = [
     {
@@ -418,8 +432,68 @@ export function Wrapped2026({ data, prevData }: Props) {
         </div>
       </Slide>
 
-      {/* Slide 8: 2026 vs 2025 Head-to-Head */}
+      {/* Slide 8: Distance Milestones */}
       <Slide isActive={currentSlide === 7} color="bg-transparent">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-amber-400 mb-3">
+          Milestones
+        </span>
+        <h2 className="text-4xl font-black tracking-tight mb-10">Going the Distance</h2>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full max-w-3xl mb-6">
+          <div className={`${cardCls} p-8 flex flex-col items-center gap-3`}>
+            <div className="p-3 rounded-2xl bg-amber-400/10 border border-amber-400/20">
+              <Footprints className="w-8 h-8 text-amber-300" />
+            </div>
+            <div className="text-7xl font-black tabular-nums leading-none text-amber-200">
+              {ms.runs15k}
+            </div>
+            <div className="text-sm uppercase tracking-[0.2em] text-slate-300 font-semibold">
+              Runs longer than 15 km
+            </div>
+            <DeltaBadge current={ms.runs15k} previous={prevMs.runs15k} />
+          </div>
+
+          <div className={`${cardCls} p-8 flex flex-col items-center gap-3`}>
+            <div className="p-3 rounded-2xl bg-emerald-400/10 border border-emerald-400/20">
+              <Bike className="w-8 h-8 text-emerald-300" />
+            </div>
+            <div className="text-7xl font-black tabular-nums leading-none text-emerald-200">
+              {ms.rides30k}
+            </div>
+            <div className="text-sm uppercase tracking-[0.2em] text-slate-300 font-semibold">
+              Bike tours longer than 30 km
+            </div>
+            <DeltaBadge current={ms.rides30k} previous={prevMs.rides30k} />
+          </div>
+        </div>
+
+        <div className="grid grid-cols-3 gap-3 md:gap-4 w-full max-w-3xl">
+          <div className={`${cardCls} p-4 flex flex-col items-center gap-1`}>
+            <span className="text-2xl font-black tabular-nums text-white">{ms.runs10k}</span>
+            <span className="text-[11px] uppercase tracking-[0.18em] text-slate-400">
+              Runs 10 km+
+            </span>
+            <DeltaBadge current={ms.runs10k} previous={prevMs.runs10k} />
+          </div>
+          <div className={`${cardCls} p-4 flex flex-col items-center gap-1`}>
+            <span className="text-2xl font-black tabular-nums text-white">{ms.rides40k}</span>
+            <span className="text-[11px] uppercase tracking-[0.18em] text-slate-400">
+              Rides 40 km+
+            </span>
+            <DeltaBadge current={ms.rides40k} previous={prevMs.rides40k} />
+          </div>
+          <div className={`${cardCls} p-4 flex flex-col items-center gap-1`}>
+            <span className="text-2xl font-black tabular-nums text-white">{ms.rides50k}</span>
+            <span className="text-[11px] uppercase tracking-[0.18em] text-slate-400">
+              Rides 50 km+
+            </span>
+            <DeltaBadge current={ms.rides50k} previous={prevMs.rides50k} />
+          </div>
+        </div>
+      </Slide>
+
+      {/* Slide 9: 2026 vs 2025 Head-to-Head */}
+      <Slide isActive={currentSlide === 8} color="bg-transparent">
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-400 mb-2">
           Progress
         </span>
@@ -464,8 +538,8 @@ export function Wrapped2026({ data, prevData }: Props) {
         </div>
       </Slide>
 
-      {/* Slide 9: Running Hall of Fame */}
-      <Slide isActive={currentSlide === 8} color="bg-transparent">
+      {/* Slide 10: Running Hall of Fame */}
+      <Slide isActive={currentSlide === 9} color="bg-transparent">
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-amber-400 mb-2">
           Leaderboard
         </span>
@@ -501,8 +575,8 @@ export function Wrapped2026({ data, prevData }: Props) {
         </div>
       </Slide>
 
-      {/* Slide 10: Cycling Hall of Fame */}
-      <Slide isActive={currentSlide === 9} color="bg-transparent">
+      {/* Slide 11: Cycling Hall of Fame */}
+      <Slide isActive={currentSlide === 10} color="bg-transparent">
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-400 mb-2">
           Leaderboard
         </span>
@@ -538,8 +612,8 @@ export function Wrapped2026({ data, prevData }: Props) {
         </div>
       </Slide>
 
-      {/* Slide 11: Outro */}
-      <Slide isActive={currentSlide === 10} color="bg-transparent">
+      {/* Slide 12: Outro */}
+      <Slide isActive={currentSlide === 11} color="bg-transparent">
         <Trophy className="w-28 h-28 text-amber-300 mb-6 drop-shadow-[0_0_28px_rgba(252,211,77,0.35)]" />
         <h1 className="text-5xl md:text-6xl font-black tracking-tight mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-emerald-300">
           What a Year!
