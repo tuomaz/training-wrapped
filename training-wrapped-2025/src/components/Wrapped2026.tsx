@@ -102,7 +102,7 @@ export function Wrapped2026({ data, prevData }: Props) {
     const rides = d.cardio_log.filter((a) => a.type === 'Cycling');
     return {
       runs10k: runs.filter((a) => a.distance_km >= 10).length,
-      runs15k: runs.filter((a) => a.distance_km > 15).length,
+      runs15k: runs.filter((a) => a.distance_km >= 14.5).length,
       rides30k: rides.filter((a) => a.distance_km > 30).length,
       rides40k: rides.filter((a) => a.distance_km >= 40).length,
       rides50k: rides.filter((a) => a.distance_km >= 50).length,
@@ -448,7 +448,7 @@ export function Wrapped2026({ data, prevData }: Props) {
               {ms.runs15k}
             </div>
             <div className="text-sm uppercase tracking-[0.2em] text-slate-300 font-semibold">
-              Runs longer than 15 km
+              Runs ~15 km+ <span className="text-slate-400 font-normal">(≥14.5 km)</span>
             </div>
             <DeltaBadge current={ms.runs15k} previous={prevMs.runs15k} />
           </div>
