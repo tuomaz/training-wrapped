@@ -70,6 +70,24 @@ function DeltaBadge({
   );
 }
 
+function formatDuration(sec?: number): string {
+  if (!sec || sec <= 0) return '';
+  const total = Math.round(sec);
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = total % 60;
+  if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+  return `${m}:${s.toString().padStart(2, '0')}`;
+}
+
+function formatPace(distanceKm: number, durationSec?: number): string {
+  if (!distanceKm || !durationSec || durationSec <= 0) return '';
+  const secPerKm = durationSec / distanceKm;
+  const mins = Math.floor(secPerKm / 60);
+  const secs = Math.floor(secPerKm % 60);
+  return `${mins}:${secs.toString().padStart(2, '0')} /km`;
+}
+
 export function Wrapped2026({ data, prevData }: Props) {
   const [currentSlide, setCurrentSlide] = useState(0);
   const totalSlides = 12;
@@ -549,13 +567,29 @@ export function Wrapped2026({ data, prevData }: Props) {
             <h3 className="text-amber-300 text-xs uppercase tracking-[0.25em] mb-4 flex items-center gap-2 font-semibold">
               <Footprints className="w-4 h-4" /> Top 5 Distance
             </h3>
-            <div className="space-y-3">
-              {data.highlights.top_5_longest_runs.map((run, i) => (
-                <div key={i} className="flex justify-between items-center border-b border-white/5 pb-2 last:border-0 last:pb-0">
-                  <span className="text-slate-400 text-sm tabular-nums">{run.date}</span>
-                  <span className="font-bold tabular-nums">{run.distance_km.toFixed(1)} km</span>
-                </div>
-              ))}
+            <div className="space-y-1">
+              {data.highlights.top_5_longest_runs.map((run, i) => {
+                const pace = formatPace(run.distance_km, run.duration_sec);
+                const speed =
+                  run.duration_sec && run.duration_sec > 0
+                    ? (run.distance_km / run.duration_sec) * 3600
+                    : 0;
+                const dur = formatDuration(run.duration_sec);
+                return (
+                  <div
+                    key={i}
+                    className="group relative flex justify-between items-center border-b border-white/5 py-2 px-2 -mx-2 rounded-lg last:border-0 hover:bg-white/[0.06] transition-colors cursor-default"
+                  >
+                    <span className="text-slate-400 text-sm tabular-nums">{run.date}</span>
+                    <span className="font-bold tabular-nums">{run.distance_km.toFixed(1)} km</span>
+                    <div className="pointer-events-none opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-150 absolute bottom-full right-0 mb-2 z-30 whitespace-nowrap rounded-xl bg-slate-950/95 border border-amber-400/30 px-3 py-1.5 text-xs text-slate-200 shadow-xl backdrop-blur-md">
+                      {pace && <span className="font-semibold text-amber-300">{pace}</span>}
+                      {speed > 0 && <span className="text-slate-400 ml-2">{speed.toFixed(1)} km/h</span>}
+                      {dur && <span className="text-slate-400 ml-2">· {dur}</span>}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -563,16 +597,32 @@ export function Wrapped2026({ data, prevData }: Props) {
             <h3 className="text-orange-300 text-xs uppercase tracking-[0.25em] mb-4 flex items-center gap-2 font-semibold">
               <Zap className="w-4 h-4" /> Top 5 Pace
             </h3>
-            <div className="space-y-3">
-              {data.highlights.top_5_fastest_runs.map((run, i) => (
-                <div key={i} className="flex justify-between items-center border-b border-white/5 pb-2 last:border-0 last:pb-0">
-                  <span className="text-slate-400 text-sm tabular-nums">{run.date}</span>
-                  <span className="font-bold tabular-nums">{run.pace} /km</span>
-                </div>
-              ))}
+            <div className="space-y-1">
+              {data.highlights.top_5_fastest_runs.map((run, i) => {
+                const dur = formatDuration(run.duration_sec);
+                return (
+                  <div
+                    key={i}
+                    className="group relative flex justify-between items-center border-b border-white/5 py-2 px-2 -mx-2 rounded-lg last:border-0 hover:bg-white/[0.06] transition-colors cursor-default"
+                  >
+                    <span className="text-slate-400 text-sm tabular-nums">{run.date}</span>
+                    <span className="font-bold tabular-nums">{run.pace} /km</span>
+                    <div className="pointer-events-none opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-150 absolute bottom-full right-0 mb-2 z-30 whitespace-nowrap rounded-xl bg-slate-950/95 border border-orange-400/30 px-3 py-1.5 text-xs text-slate-200 shadow-xl backdrop-blur-md">
+                      <span className="font-semibold text-orange-300">
+                        {run.distance_km.toFixed(1)} km
+                      </span>
+                      <span className="text-slate-400 ml-2">{run.speed_kmh.toFixed(1)} km/h</span>
+                      {dur && <span className="text-slate-400 ml-2">· {dur}</span>}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
+        <p className="mt-5 text-[11px] uppercase tracking-[0.2em] text-slate-500">
+          Hover a row for pace, speed &amp; distance
+        </p>
       </Slide>
 
       {/* Slide 11: Cycling Hall of Fame */}
@@ -586,13 +636,34 @@ export function Wrapped2026({ data, prevData }: Props) {
             <h3 className="text-emerald-300 text-xs uppercase tracking-[0.25em] mb-4 flex items-center gap-2 font-semibold">
               <Bike className="w-4 h-4" /> Top 5 Distance
             </h3>
-            <div className="space-y-3">
-              {data.highlights.top_5_longest_rides.map((ride, i) => (
-                <div key={i} className="flex justify-between items-center border-b border-white/5 pb-2 last:border-0 last:pb-0">
-                  <span className="text-slate-400 text-sm tabular-nums">{ride.date}</span>
-                  <span className="font-bold tabular-nums">{ride.distance_km.toFixed(1)} km</span>
-                </div>
-              ))}
+            <div className="space-y-1">
+              {data.highlights.top_5_longest_rides.map((ride, i) => {
+                const dur = ride.duration_str || formatDuration(ride.duration_sec);
+                return (
+                  <div
+                    key={i}
+                    className="group relative flex justify-between items-center border-b border-white/5 py-2 px-2 -mx-2 rounded-lg last:border-0 hover:bg-white/[0.06] transition-colors cursor-default"
+                  >
+                    <span className="text-slate-400 text-sm tabular-nums">{ride.date}</span>
+                    <span className="font-bold tabular-nums">{ride.distance_km.toFixed(1)} km</span>
+                    <div className="pointer-events-none opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-150 absolute bottom-full right-0 mb-2 z-30 max-w-xs rounded-xl bg-slate-950/95 border border-emerald-400/30 px-3 py-1.5 text-left text-xs text-slate-200 shadow-xl backdrop-blur-md">
+                      <div className="whitespace-nowrap">
+                        {ride.speed_kmh && ride.speed_kmh > 0 && (
+                          <span className="font-semibold text-emerald-300">
+                            {ride.speed_kmh.toFixed(1)} km/h
+                          </span>
+                        )}
+                        {dur && <span className="text-slate-400 ml-2">· {dur}</span>}
+                      </div>
+                      {ride.route && (
+                        <div className="text-[11px] text-slate-400 mt-0.5 truncate">
+                          {ride.route}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -600,16 +671,38 @@ export function Wrapped2026({ data, prevData }: Props) {
             <h3 className="text-amber-300 text-xs uppercase tracking-[0.25em] mb-4 flex items-center gap-2 font-semibold">
               <Zap className="w-4 h-4" /> Top 5 Speed
             </h3>
-            <div className="space-y-3">
-              {data.highlights.top_5_fastest_rides.map((ride, i) => (
-                <div key={i} className="flex justify-between items-center border-b border-white/5 pb-2 last:border-0 last:pb-0">
-                  <span className="text-slate-400 text-sm tabular-nums">{ride.date}</span>
-                  <span className="font-bold tabular-nums">{ride.speed_kmh.toFixed(1)} km/h</span>
-                </div>
-              ))}
+            <div className="space-y-1">
+              {data.highlights.top_5_fastest_rides.map((ride, i) => {
+                const dur = ride.duration_str || formatDuration(ride.duration_sec);
+                return (
+                  <div
+                    key={i}
+                    className="group relative flex justify-between items-center border-b border-white/5 py-2 px-2 -mx-2 rounded-lg last:border-0 hover:bg-white/[0.06] transition-colors cursor-default"
+                  >
+                    <span className="text-slate-400 text-sm tabular-nums">{ride.date}</span>
+                    <span className="font-bold tabular-nums">{ride.speed_kmh.toFixed(1)} km/h</span>
+                    <div className="pointer-events-none opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-150 absolute bottom-full right-0 mb-2 z-30 max-w-xs rounded-xl bg-slate-950/95 border border-amber-400/30 px-3 py-1.5 text-left text-xs text-slate-200 shadow-xl backdrop-blur-md">
+                      <div className="whitespace-nowrap">
+                        <span className="font-semibold text-amber-300">
+                          {ride.distance_km.toFixed(1)} km
+                        </span>
+                        {dur && <span className="text-slate-400 ml-2">· {dur}</span>}
+                      </div>
+                      {ride.route && (
+                        <div className="text-[11px] text-slate-400 mt-0.5 truncate">
+                          {ride.route}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
+        <p className="mt-5 text-[11px] uppercase tracking-[0.2em] text-slate-500">
+          Hover a row for speed, distance &amp; route
+        </p>
       </Slide>
 
       {/* Slide 12: Outro */}

@@ -18,10 +18,30 @@ export interface WrappedData {
     best_run_week: { week: number; distance: number };
     best_cycle_week: { week: number; distance: number };
     best_gym_month: { month: number; count: number };
-    top_5_longest_runs: { date: string; distance_km: number }[];
-    top_5_fastest_runs: { date: string; distance_km: number; speed_kmh: number; pace: string }[];
-    top_5_longest_rides: { date: string; distance_km: number }[];
-    top_5_fastest_rides: { date: string; distance_km: number; speed_kmh: number }[];
+    top_5_longest_runs: { date: string; distance_km: number; duration_sec?: number }[];
+    top_5_fastest_runs: {
+      date: string;
+      distance_km: number;
+      duration_sec?: number;
+      speed_kmh: number;
+      pace: string;
+    }[];
+    top_5_longest_rides: {
+      date: string;
+      distance_km: number;
+      duration_sec?: number;
+      duration_str?: string;
+      speed_kmh?: number;
+      route?: string;
+    }[];
+    top_5_fastest_rides: {
+      date: string;
+      distance_km: number;
+      duration_sec?: number;
+      duration_str?: string;
+      speed_kmh: number;
+      route?: string;
+    }[];
   };
   charts: {
     monthly: { month: number; run: number; cycle: number; gym: number; total: number }[];
