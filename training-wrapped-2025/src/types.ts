@@ -47,6 +47,10 @@ export interface WrappedData {
     monthly: { month: number; run: number; cycle: number; gym: number; total: number }[];
     day_of_week: { day: string; count: number }[];
   };
+  gym_log: {
+    date: string;
+    exercises: string[];
+  }[];
   cardio_log: {
     date: string;
     type: string;

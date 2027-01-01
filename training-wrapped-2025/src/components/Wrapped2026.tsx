@@ -88,6 +88,39 @@ function formatPace(distanceKm: number, durationSec?: number): string {
   return `${mins}:${secs.toString().padStart(2, '0')} /km`;
 }
 
+function findLongestStreakRange(data: WrappedData): { start: string; end: string } | null {
+  const uniqueDates = Array.from(
+    new Set([...data.cardio_log.map((a) => a.date), ...data.gym_log.map((g) => g.date)]),
+  ).sort();
+  if (uniqueDates.length === 0) return null;
+
+  let bestLen = 0;
+  let bestStart = uniqueDates[0];
+  let bestEnd = uniqueDates[0];
+  let curLen = 0;
+  let curStart = uniqueDates[0];
+  let prevDayMs: number | null = null;
+
+  for (const s of uniqueDates) {
+    const dayMs = Date.parse(`${s}T00:00:00Z`);
+    if (Number.isNaN(dayMs)) continue;
+    if (prevDayMs !== null && Math.round((dayMs - prevDayMs) / 86_400_000) === 1) {
+      curLen += 1;
+    } else {
+      curLen = 1;
+      curStart = s;
+    }
+    if (curLen > bestLen) {
+      bestLen = curLen;
+      bestStart = curStart;
+      bestEnd = s;
+    }
+    prevDayMs = dayMs;
+  }
+
+  return { start: bestStart, end: bestEnd };
+}
+
 export function Wrapped2026({ data, prevData }: Props) {
   const [currentSlide, setCurrentSlide] = useState(0);
   const totalSlides = 12;
@@ -128,6 +161,7 @@ export function Wrapped2026({ data, prevData }: Props) {
   };
   const ms = countMilestones(data);
   const prevMs = countMilestones(prevData);
+  const streakRange = findLongestStreakRange(data);
 
   const comparisonRows = [
     {
@@ -257,7 +291,9 @@ export function Wrapped2026({ data, prevData }: Props) {
           Consistency
         </span>
         <h2 className="text-4xl font-black tracking-tight mb-8">Unstoppable</h2>
-        <div className={`${cardCls} px-12 py-10 flex flex-col items-center`}>
+        <div
+          className={`group relative ${cardCls} px-12 py-10 flex flex-col items-center cursor-default hover:border-orange-400/30 transition-colors`}
+        >
           <Flame className="w-20 h-20 text-orange-400 mb-4 drop-shadow-[0_0_24px_rgba(251,146,60,0.45)]" />
           <div className="text-8xl font-black tabular-nums leading-none mb-2">
             {data.highlights.longest_streak}
@@ -268,8 +304,18 @@ export function Wrapped2026({ data, prevData }: Props) {
             previous={prevData.highlights.longest_streak}
             unit=" d"
           />
+          {streakRange && (
+            <div className="pointer-events-none opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-150 absolute -bottom-12 left-1/2 -translate-x-1/2 z-30 whitespace-nowrap rounded-xl bg-slate-950/95 border border-orange-400/30 px-3.5 py-1.5 text-xs text-slate-200 shadow-xl backdrop-blur-md tabular-nums">
+              <span className="font-semibold text-orange-300">{streakRange.start}</span>
+              <span className="text-slate-500 mx-1.5">→</span>
+              <span className="font-semibold text-orange-300">{streakRange.end}</span>
+            </div>
+          )}
         </div>
-        <p className="mt-6 text-slate-400 text-sm">You kept showing up.</p>
+        <p className="mt-8 text-slate-400 text-sm">You kept showing up.</p>
+        <p className="mt-2 text-[11px] uppercase tracking-[0.2em] text-slate-500">
+          Hover the card for dates
+        </p>
       </Slide>
 
       {/* Slide 4: Monthly Breakdown vs 2025 */}
