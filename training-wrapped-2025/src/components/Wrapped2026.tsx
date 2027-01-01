@@ -23,6 +23,104 @@ import {
   Legend,
 } from 'recharts';
 import { WrappedData, MONTH_NAMES } from '../types';
+import spotlightsData from '../data/spotlights_2026.json';
+
+interface SpotlightItem {
+  badge: string;
+  title: string;
+  date: string;
+  primary: string;
+  secondary: string;
+  duration: string;
+  route?: string;
+  eleGainM: number;
+  track: string;
+  startX: number;
+  startY: number;
+}
+
+const spotlights = spotlightsData as {
+  running: SpotlightItem[];
+  cycling: SpotlightItem[];
+  bonus: {
+    tripleDay: string;
+    multiSessionDays: number;
+    earliestRun: { date: string; time: string };
+  };
+};
+
+function RouteCard({
+  item,
+  accent,
+  glow,
+  badgeClass,
+  isActive,
+}: {
+  item: SpotlightItem;
+  accent: string;
+  glow: string;
+  badgeClass: string;
+  isActive: boolean;
+}) {
+  return (
+    <div className="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-3xl p-5 flex flex-col gap-3 shadow-2xl shadow-black/40 text-left">
+      <div className="flex items-center justify-between gap-2">
+        <span
+          className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-[0.2em] border ${badgeClass}`}
+        >
+          {item.badge}
+        </span>
+        <span className="text-xs text-slate-400 tabular-nums">{item.date}</span>
+      </div>
+
+      {/* Minimalist GPS Route Outline */}
+      <div
+        className="relative w-full aspect-square max-h-44 rounded-2xl bg-[#070a0f] border border-white/10 overflow-hidden flex items-center justify-center"
+        style={{
+          backgroundImage:
+            'radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px)',
+          backgroundSize: '14px 14px',
+        }}
+      >
+        <svg viewBox="0 0 200 200" className="w-full h-full">
+          <polyline
+            points={item.track}
+            fill="none"
+            stroke={glow}
+            strokeWidth="7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            opacity="0.35"
+          />
+          <polyline
+            key={isActive ? `${item.date}-on` : `${item.date}-off`}
+            points={item.track}
+            fill="none"
+            stroke={accent}
+            strokeWidth="3"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <circle cx={item.startX} cy={item.startY} r="4.5" fill="#f8fafc" stroke={accent} strokeWidth="2" />
+        </svg>
+      </div>
+
+      <div className="space-y-1">
+        <div className="text-sm font-bold text-white leading-tight">{item.title}</div>
+        {item.route && (
+          <div className="text-[11px] text-slate-400 truncate" title={item.route}>
+            {item.route}
+          </div>
+        )}
+        <div className="flex items-baseline justify-between gap-2 pt-1 tabular-nums">
+          <span className="text-2xl font-black text-white">{item.primary}</span>
+          <span className="text-xs font-semibold text-slate-300">{item.secondary}</span>
+        </div>
+        <div className="text-[11px] text-slate-400 tabular-nums">Duration {item.duration}</div>
+      </div>
+    </div>
+  );
+}
 
 interface Props {
   data: WrappedData;
@@ -123,7 +221,7 @@ function findLongestStreakRange(data: WrappedData): { start: string; end: string
 
 export function Wrapped2026({ data, prevData }: Props) {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const totalSlides = 12;
+  const totalSlides = 14;
 
   const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % totalSlides);
   const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + totalSlides) % totalSlides);
@@ -671,8 +769,30 @@ export function Wrapped2026({ data, prevData }: Props) {
         </p>
       </Slide>
 
-      {/* Slide 11: Cycling Hall of Fame */}
+      {/* Slide 11: Running Spotlight */}
       <Slide isActive={currentSlide === 10} color="bg-transparent">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-amber-400 mb-2">
+          Spotlight
+        </span>
+        <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6">
+          Standout Runs
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-5 w-full max-w-5xl">
+          {spotlights.running.map((item) => (
+            <RouteCard
+              key={item.badge}
+              item={item}
+              accent="#fbbf24"
+              glow="#f59e0b"
+              badgeClass="bg-amber-400/15 text-amber-300 border-amber-400/25"
+              isActive={currentSlide === 10}
+            />
+          ))}
+        </div>
+      </Slide>
+
+      {/* Slide 12: Cycling Hall of Fame */}
+      <Slide isActive={currentSlide === 11} color="bg-transparent">
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-400 mb-2">
           Leaderboard
         </span>
@@ -751,17 +871,50 @@ export function Wrapped2026({ data, prevData }: Props) {
         </p>
       </Slide>
 
-      {/* Slide 12: Outro */}
-      <Slide isActive={currentSlide === 11} color="bg-transparent">
+      {/* Slide 13: Cycling Spotlight */}
+      <Slide isActive={currentSlide === 12} color="bg-transparent">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-400 mb-2">
+          Spotlight
+        </span>
+        <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6">
+          Standout Rides
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-5 w-full max-w-5xl">
+          {spotlights.cycling.map((item) => (
+            <RouteCard
+              key={item.badge}
+              item={item}
+              accent="#34d399"
+              glow="#10b981"
+              badgeClass="bg-emerald-400/15 text-emerald-300 border-emerald-400/25"
+              isActive={currentSlide === 12}
+            />
+          ))}
+        </div>
+        <p className="mt-4 text-[11px] uppercase tracking-[0.18em] text-slate-500">
+          Longest overall: 58.6 km on 2026-06-27 (manual log, no GPX)
+        </p>
+      </Slide>
+
+      {/* Slide 14: Outro */}
+      <Slide isActive={currentSlide === 13} color="bg-transparent">
         <Trophy className="w-28 h-28 text-amber-300 mb-6 drop-shadow-[0_0_28px_rgba(252,211,77,0.35)]" />
         <h1 className="text-5xl md:text-6xl font-black tracking-tight mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-emerald-300">
           What a Year!
         </h1>
-        <p className="text-xl text-slate-300 mb-8">
+        <p className="text-xl text-slate-300 mb-6">
           1,000+ km running and {data.summary.total_sessions} sessions strong. See you in 2027.
         </p>
-        <div className={`${cardCls} px-6 py-3 text-sm text-slate-300`}>
-          <span className="text-amber-300 font-semibold">{powerDay}s</span> were your power days.
+        <div className="flex flex-wrap justify-center gap-3 max-w-2xl">
+          <div className={`${cardCls} px-5 py-2.5 text-sm text-slate-300`}>
+            <span className="text-amber-300 font-semibold">{powerDay}s</span> were your power days.
+          </div>
+          <div className={`${cardCls} px-5 py-2.5 text-sm text-slate-300 tabular-nums`}>
+            Triple-threat day: <span className="text-emerald-300 font-semibold">{spotlights.bonus.tripleDay}</span>
+          </div>
+          <div className={`${cardCls} px-5 py-2.5 text-sm text-slate-300 tabular-nums`}>
+            Earliest run: <span className="text-orange-300 font-semibold">{spotlights.bonus.earliestRun.time}</span> ({spotlights.bonus.earliestRun.date})
+          </div>
         </div>
       </Slide>
     </div>
